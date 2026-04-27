@@ -1,0 +1,236 @@
+button#keyBtn,
+.keyBtn,
+.titleBtn {
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 10px;
+  color: rgb(255 255 255);
+  background-color: #222222;
+  box-shadow: 1px 1px 3px #939393;
+  transition: background 0.1s;
+  width: 100%;
+  font-size: 16px;
+  position: relative;
+  height: 35px;
+  text-align: left;
+  padding-left: 30px;
+  padding-top: 1px;
+  white-space: nowrap;
+}
+
+button#keyBtn img,
+.keyBtn img,
+.titleBtn img {
+  width: 25px;
+  vertical-align: middle;
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  /* animation: shakeIcon 1s ease 0s 1 normal both; */
+}
+button#keyBtn:hover {
+  background-color: rgb(0, 0, 0);
+  box-shadow: 0px 0px 5px #7f7f7f;
+}
+#keyChatGptBtn:hover,
+#titleBtn:hover {
+  background-color: #78ad9f;
+  box-shadow: 0px 0px 5px #7f7f7f;
+  border-color: #4d7a6e;
+}
+
+#keyBardBtn:hover,
+#titleBardBtn:hover {
+  background-color: #9f78ad;
+  box-shadow: 0px 0px 5px #7f7f7f;
+  border-color: #61496a;
+}
+
+#titleBtnContain {
+  display: grid;
+  column-gap: 4px;
+  row-gap: 4px;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 0px;
+}
+
+#btnContain {
+  display: grid;
+  column-gap: 4px;
+  row-gap: 4px;
+  grid-template-columns: 1fr 1fr;
+}
+
+#btnContain > button > span,
+#titleBtnContain > button > span {
+  padding-left: 5px;
+}
+
+#keyBtn,
+.keyBtn {
+  height: 35px !important;
+  line-height: 1 !important;
+}
+
+#keyUniqueBtn {
+  background: white;
+  color: #222222;
+}
+
+/* button#keyBtn:hover > img {
+} */
+
+textarea#content-keywords-ui-textarea {
+  height: 300px !important;
+  font-size: 16px !important;
+}
+
+textarea[data-t="asset-title-content-tagger"] {
+  height: 125px !important;
+  font-size: 16px !important;
+}
+
+@keyframes shakeIcon {
+  0%,
+  100% {
+    transform: translateX(0%);
+    transform-origin: 50% 50%;
+  }
+
+  15% {
+    transform: translateX(-8px) rotate(-6deg);
+  }
+
+  30% {
+    transform: translateX(5px) rotate(6deg);
+  }
+
+  45% {
+    transform: translateX(-5px) rotate(-3.6deg);
+  }
+
+  60% {
+    transform: translateX(2.5px) rotate(2.4deg);
+  }
+
+  75% {
+    transform: translateX(-3px) rotate(-1.2deg);
+  }
+}
+
+.uploads-page {
+  height: 100vh !important;
+  max-height: none !important;
+}
+
+#extensionIframe {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 45px;
+  overflow: hidden;
+  border: none;
+}
+
+.upload-tile {
+  border: 1px solid #fefefe !important;
+}
+
+.upload-statusbar__wrapper {
+  width: 182px !important;
+}
+
+.icon-radio-active:before {
+  font-size: 15px !important;
+}
+
+.loadingThumbnail {
+  border: 1px solid transparent !important;
+}
+
+.uploadingThumbnail {
+  border: 1px solid rgba(4, 178, 11, 0.5) !important;
+  animation: blink 0.5s step-end infinite alternate;
+}
+
+.uploadingThumbnail .upload-tile__wrapper::after {
+  content: "";
+  position: relative;
+  display: block;
+  width: 180px;
+  height: 180px;
+  border: 10px solid rgba(4, 178, 10, 0.863) !important ;
+}
+
+.completedThumbnail {
+  border: 1px solid rgba(4, 178, 11, 0.5) !important;
+  border-image: none !important;
+}
+
+.failThumbnail {
+  border: 1px solid rgba(178, 4, 4, 0.5) !important;
+  border-image: none !important;
+}
+
+.loadingThumbnail::before,
+.uploadingThumbnail::before,
+.completedThumbnail::before,
+.failThumbnail::before {
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+  z-index: 1;
+  position: absolute;
+  right: 0;
+  content: "";
+}
+
+/* .loadingThumbnail::before {
+  background-image: url("chrome-extension://__MSG_@@extension_id__/images/loader_blue.svg");
+  filter: opacity(1);
+  animation: rotate-bg-loading 3s infinite linear;
+} */
+.uploadingThumbnail::before {
+  background-image: url("chrome-extension://__MSG_@@extension_id__/images/upload_green.svg");
+  filter: opacity(1);
+  animation: rotate-bg-uploading 0.5s infinite linear;
+}
+.completedThumbnail::before {
+  background-image: url("chrome-extension://__MSG_@@extension_id__/images/circle-check_green.svg");
+  filter: opacity(1);
+  animation: rotate-bg-completed 1s infinite linear;
+}
+.failThumbnail::before {
+  background-image: url("chrome-extension://__MSG_@@extension_id__/images/alert-circle_red.svg");
+  filter: opacity(1);
+}
+
+@keyframes rotate-bg-loading {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes rotate-bg-uploading {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotate-bg-completed {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}

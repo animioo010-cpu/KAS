@@ -1,0 +1,151 @@
+{
+  "extName": { "message": "Easy Keywords สำหรับ AdobeStock" },
+  "extShortName": { "message": "อีซี่คีเวิร์ด" },
+  "extDescription": {
+    "message": "ค้นหาคีเวิร์ดรูปภาพอัตโนมัติ ด้วยAI สำหรับเว็บ AdobeStock"
+  },
+  "extTitle": { "message": "Easy Keywords สำหรับ AdobeStock" },
+  "btnNameGPT": { "message": "ชื่อภาพ ChatGPT" },
+  "btnNameGem": { "message": "ชื่อภาพ Gemini" },
+  "btnTitleIms": { "message": "คีเวิร์ด imStocker" },
+  "btnTitleGPT": { "message": "คีเวิร์ด ChatGPT" },
+  "btnTitleGem": { "message": "คีเวิร์ด Gemini" },
+  "btnRemoveRep": { "message": "ลบคีเวิร์ดซ้ำ" },
+  "loadingTextIms": { "message": "กำลังค้นหาคีเวิร์ด" },
+  "loadingTextAi": { "message": "กำลังเชื่อมต่อ" },
+  "copyKeyword": { "message": "คัดลอกคีเวิร์ด" },
+  "copying": { "message": "กำลังคัดลอก" },
+  "pleaseWait": { "message": "กรุณารอสักครู่" },
+  "copyingSoon": { "message": "คัดลอกอัตโนมัติ ในอีก" },
+  "btnRemoveAll": { "message": "ลบทั้งหมด" },
+  "btnTranslate": { "message": "แปลภาษา" },
+  "yourKeywords": { "message": "คีเวิร์ดของคุณ" },
+  "selfSearch": { "message": "ค้นหาด้วยตัวเอง คลิกที่นี่" },
+  "imstockerLimit": {
+    "message": "ท่านใช้งานเกินจำนวนจำกัดต่อวัน กรุณา sign in บนเว็บ imstocker.com เพื่อใช้งานต่อเนื่อง(ฟรี)"
+  },
+  "cuttingWord": { "message": "กำลังตัดคำค้นหา" },
+  "errorNotFound": { "message": "เกิดข้อผิดพลาด ไม่เจอคีเวิร์ดที่ค้นหา" },
+  "GPTConnecting": { "message": "กำลังเชื่อมต่อ ChatGPT" },
+  "GemConnecting": { "message": "กำลังเชื่อมต่อ Google Gemini" },
+  "error": { "message": "เกิดข้อผิดพลาด" },
+  "GPTLimit": {
+    "message": "กรณีท่านใช้ ChatGPT เวอร์ชั่นฟรี จะสามารถใช้ได้ 30ครั้ง/ชั่วโมง กรุณารอใช้ในอีก1ชั่วโมง"
+  },
+  "GemLimit": {
+    "message": "กรณีท่านใช้ Gemini เวอร์ชั่นฟรี จะสามารถใช้ได้ 30ครั้ง/ชั่วโมง กรุณารอใช้ในอีก1ชั่วโมง"
+  },
+  "advanceMode": { "message": "โหมดAIอัตโนมัติ (แม่นยำสูง)" },
+  "logInWithGoogle": { "message": "ล๊อกอินด้วยบัญชี Google" },
+  "logOut": { "message": "ออกจากระบบ" },
+  "requireLogin": { "message": "ล๊อคอินเพื่อใช้งานตัวเลือกนี้." },
+  "remain": { "message": "คงเหลือ" },
+  "credits": { "message": "เครดิต" },
+  "addMoreCredits": { "message": "เพิ่มจำนวนเครดิต" },
+  "noCreditLeft": { "message": "คุณใช้จำนวนเครดิตหมดแล้ว กรุณาเติมเครดิต" },
+  "maxOfQueue": { "message": "จำนวนงานในคิวเต็ม. กรุณารอสักครู่" },
+  "failGenerate": {
+    "message": "เกิดข้อผิดพลาด เนื่องจากมีผู้ใช้จำนวนมาก, จำนวนเครดิตของคุณจะไม่ถูกหัก"
+  },
+  "contactUs": { "message": "ติดต่อเรา" },
+  "Novice": { "message": "ลองใช้" },
+  "Beginner": { "message": "เริ่มต้น" },
+  "Regular": { "message": "มาตรฐาน" },
+  "Loyal": { "message": "ขั้นสูง" },
+  "Expert": { "message": "ผู้ชำนาญ" },
+  "Extreme": { "message": "เอ็กซ์ตรีม!" },
+  "pleaseProvideTitle": { "message": "กรุณากรอกชื่อรูปภาพก่อน" },
+  "new": { "message": "(ใหม่!) " },
+  "upscaler": { "message": "ขยายภาพ" },
+  "upscale": { "message": "ขยายภาพ" },
+  "deleteImage": { "message": "ลบภาพนี้" },
+  "downloadUpscale": { "message": "ดาวน์โหลดภาพ" },
+  "dragImage": { "message": "ลากภาพมาที่นี่" },
+  "clickSelectFile": { "message": "หรือ คลิกเพื่อเลือกภาพ" },
+  "fileNotExceed": { "message": "ขนาดไฟล์ภาพ ไม่เกิน 10 MB" },
+  "only20Images": {
+    "message": "เฉพาะ 20 ภาพล่าสุด จะถูกบันทึกและแสดง"
+  },
+  "only100Prompts": {
+    "message": "ระบบบันทึกและแสดง เฉพาะประวัติ 100ลำดับล่าสุด"
+  },
+  "creative": { "message": "ความสร้างสรรค์" },
+  "dimensions": { "message": "" },
+  "original": { "message": "ขนาดภาพเดิม" },
+  "output": { "message": "ขนาดภาพขยาย" },
+  "cost": { "message": "เครดิตที่ใข้" },
+  "low": { "message": "ต่ำ" },
+  "high": { "message": "สูง" },
+  "none": { "message": "ไม่มี" },
+  "history": { "message": "ประวัติการใช้งาน" },
+  "applyHistory": { "message": "ใช้คีเวิร์ดนี้อีกครั้ง" },
+  "errorUnsuitableImage": {
+    "message": "เอไอตีความว่า ภาพนี้ไม่เหมาะสม/ล่อแหลม และจะไม่ประมวลผลภาพนี้อีก, จำนวนเครดิตของคุณจะไม่ถูกหัก"
+  },
+  "autoClick": { "message": "เปิดตัวช่วยการคลิก" },
+  "aiTuning": { "message": "ปรับแต่ง" },
+  "aiTuningDescribe": { "message": "ปรับแต่งผลลัพท์" },
+  "short": { "message": "กระชับ" },
+  "medium": { "message": "มาตรฐาน" },
+  "default": { "message": "ค่าเริ่มต้น" },
+  "title": { "message": "ชื่อภาพ" },
+  "keywords": { "message": "คีเวิร์ด" },
+  "save": { "message": "บันทึก" },
+  "close": { "message": "ปิด" },
+  "descibeTheImage": {
+    "message": "อธิบายภาพ(เป็นภาษาอังกฤษ) กรุณาใช้ รูปแบบ และ สไตล์การเขียนเดียวกันในทั้งสองภาพ"
+  },
+  "pleaseProvideTitleMax200": {
+    "message": "กรุณากรอกชื่อภาพ (ไม่เกิน 200 ตัวอักษร)"
+  },
+  "titleMax200": { "message": "ชื่อภาพต้องไม่เกิน 200 ตัวอักษร" },
+  "unknown": { "message": "ไม่มีข้อมูล" },
+  "showMore": { "message": "แสดงข้อมูล" },
+  "hide": { "message": "ซ่อน" },
+  "autoFormFill": { "message": "เติมข้อมูลในฟอร์มอัตโนมัติ" },
+  "autoFill": { "message": "เติมข้อมูลอัตโนมัติ" },
+  "category": { "message": "หมวดหมู่" },
+  "peopleOrProperty": { "message": "บุคคลหรือทรัพย์สิน" },
+  "keywordsPlaceHolder": {
+    "message": "คั่นคีเวิร์ดแต่ละคำด้วยเครื่องหมาย , (จุลภาค)"
+  },
+  "addKeywords": { "message": "เพิ่มคำคีเวิร์ดเหล่านี้ทุกครั้ง" },
+  "removeKeywords": { "message": "ลบคำคีเวิร์ดเหล่านี้ทุกครั้ง" },
+  "chooseFileType": { "message": "เลือกประเภทไฟล์" },
+  "chooseCategory": { "message": "เลือกหมวดหมู่" },
+  "noForRecognize": {
+    "message": "เลือก \"ไม่\" สำหรับ \"บุคคลหรือทรัพย์สินที่สามารถระบุตัวตนได้\" เสมอ"
+  },
+  "alwaysAI": {
+    "message": "เลือก \"สร้างขึ้นโดยเครื่องมือ AI\" เสมอ"
+  },
+  "chooseFictional": {
+    "message": "เลือก \"บุคคลและทรัพย์สินต้องเป็นสิ่งสมมุติ\""
+  },
+  "placeAt": { "message": "วางไว้ที่" },
+  "front": { "message": "หน้าสุด" },
+  "back": { "message": "หลังสุด" },
+  "custom": { "message": "ระบุเอง" },
+  "enter049": { "message": "ใส่เลข (0–49)" },
+  "guideKeyword": {
+    "message": "ใช้คีย์เวิร์ดของคุณเพื่อกำหนดแนวทางผลลัพท์ที่ AI สร้างออกมา(ชื่อภาพ และ คีเวิร์ด)"
+  },
+  "only3keyword": {
+    "message": "เฉพาะ 3คีเวิร์ดแรกในแต่ละฟีล จะถูกใช้"
+  },
+  "helpAIByKeyword": {
+    "message": "ช่วยให้ AI ตีความภาพหรือวิดีโอตามคีย์เวิร์ดที่คุณเลือกใช้"
+  },
+  "singleKeyword": { "message": "เปิดใช้งานโหมดคีย์เวิร์ดคำเดียว" },
+  "singleKeywordDescribe": {
+    "message": "เมื่อตัวเลือกนี้ถูกเปิดใช้งาน คีย์เวิร์ดที่สร้างทั้งหมดจะมีเพียงหนึ่งคำต่อคีย์เวิร์ดเท่านั้น และจะไม่อนุญาตให้ใช้คีย์เวิร์ดที่มีหลายคำ"
+  },
+  "startText": { "message": "ขึ้นต้นด้วย" },
+  "endText": { "message": "ลงท้ายด้วย" },
+  "numberOfKeywords": { "message": "จำนวนของคีเวิร์ด" },
+  "nicheKeyword": { "message": "เปิดใช้งานโหมดคีย์เวิร์ดเฉพาะทาง" },
+  "nicheKeywordDescription": {
+    "message": "เมื่อตัวเลือกนี้ถูกเปิดใช้งาน คีย์เวิร์ดที่สร้างจะเป็นคำศัพท์เฉพาะทาง และ คำศัพท์ยากๆ **แต่ความเกี่ยวข้องจะน้อยลง**"
+  },
+  "coupon": { "message": "คูปอง" }
+}
