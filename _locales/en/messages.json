@@ -1,0 +1,153 @@
+{
+  "extName": { "message": "Easy Keywords for AdobeStock" },
+  "extShortName": { "message": "Easy Keyword" },
+  "extDescription": {
+    "message": "Easy get keywords(powered by AI) and adding keywords to AdobeStock"
+  },
+  "extTitle": { "message": "Easy Keywords for AdobeStock" },
+  "btnNameGPT": { "message": "Title ChatGPT" },
+  "btnNameGem": { "message": "Title Gemini" },
+  "btnTitleIms": { "message": "keyword imStocker" },
+  "btnTitleGPT": { "message": "keyword ChatGPT" },
+  "btnTitleGem": { "message": "keyword Gemini" },
+  "btnRemoveRep": { "message": "remove duplicates" },
+  "loadingTextIms": { "message": "Searching Keywords" },
+  "loadingTextAi": { "message": "Connecting" },
+  "copyKeyword": { "message": "Copy Keyword" },
+  "copying": { "message": "copying" },
+  "pleaseWait": { "message": "Please wait" },
+  "copyingSoon": { "message": "auto copy in" },
+  "btnRemoveAll": { "message": "Remove all" },
+  "btnTranslate": { "message": "Translate" },
+  "yourKeywords": { "message": "Your keywords" },
+  "selfSearch": { "message": "Manual Search Click Here" },
+  "imstockerLimit": {
+    "message": "Your usage reach Limit. Please sign in on imstocker.com to continue(Free)"
+  },
+  "cuttingWord": { "message": "Narrowing search" },
+  "errorNotFound": { "message": "Error, Keyword not found." },
+  "GPTConnecting": { "message": "Connecting ChatGPT" },
+  "GemConnecting": { "message": "Connecting Google Gemini" },
+  "error": { "message": "Error" },
+  "GPTLimit": {
+    "message": "In the case you are using free version of ChatGPT. You are able to use 30prompts/hour. Please wait 1 hour to continue"
+  },
+  "GemLimit": {
+    "message": "In the case you are using free version of Gemini. You are able to use 30prompts/hour. Please wait 1 hour to continue"
+  },
+  "advanceMode": { "message": "AI Auto Mode (Accuracy)" },
+  "logInWithGoogle": { "message": "Log in with Google" },
+  "logOut": { "message": "Log out" },
+  "requireLogin": { "message": "This feature requires logging in." },
+  "remain": { "message": "remain" },
+  "credits": { "message": "credits" },
+  "addMoreCredits": { "message": "Add more credits" },
+  "noCreditLeft": { "message": "No Credit Left, Please add your credit." },
+  "maxOfQueue": { "message": "Too much works in the queue. Please slow down" },
+  "failGenerate": {
+    "message": "Fail. Due to high user traffic at the moment, your credit will not be deducted."
+  },
+  "contactUs": { "message": "contact Us" },
+  "Novice": { "message": "Novice" },
+  "Beginner": { "message": "Beginner" },
+  "Regular": { "message": "Regular" },
+  "Loyal": { "message": "Loyal" },
+  "Expert": { "message": "Expert" },
+  "Extreme": { "message": "Extreme!" },
+  "pleaseProvideTitle": {
+    "message": "Please provide a title for the image first."
+  },
+  "new": { "message": "(New!) " },
+  "upscaler": { "message": "Upscaler" },
+  "upscale": { "message": "Upscale" },
+  "deleteImage": { "message": "Delete this Image" },
+  "downloadUpscale": { "message": "Download Upscaled" },
+  "dragImage": { "message": "Drag images here" },
+  "clickSelectFile": { "message": "or click to select files" },
+  "fileNotExceed": { "message": "file should not exceed 10 MB" },
+  "only20Images": {
+    "message": "Only the most recent 20 images will be retained and displayed."
+  },
+  "only100Prompts": {
+    "message": "Only recent 100 prompts will be saved and displayed."
+  },
+  "creative": { "message": "Creative" },
+  "dimensions": { "message": "Dimensions" },
+  "original": { "message": "Original" },
+  "output": { "message": "Output" },
+  "cost": { "message": "Cost" },
+  "low": { "message": "Low" },
+  "high": { "message": "High" },
+  "none": { "message": "none" },
+  "history": { "message": "History" },
+  "applyHistory": { "message": "Apply This Prompt" },
+  "errorUnsuitableImage": {
+    "message": "AI's determined image is inappropriate and will not process this again. your credit will not be deducted."
+  },
+  "autoClick": { "message": "Enable Auto Click" },
+  "aiTuning": { "message": "Customize" },
+  "aiTuningDescribe": { "message": "Customize AI result" },
+  "short": { "message": "Short" },
+  "medium": { "message": "Medium" },
+  "default": { "message": "Default" },
+  "title": { "message": "Title" },
+  "keywords": { "message": "Keywords" },
+  "save": { "message": "SAVE" },
+  "close": { "message": "close" },
+  "descibeTheImage": {
+    "message": "Describe the images. Ensure consistency in pattern and writing style for both images."
+  },
+  "pleaseProvideTitleMax200": {
+    "message": "please provide title (max 200 charecters)"
+  },
+  "titleMax200": { "message": "title is max 200 charecters" },
+  "unknown": { "message": "Unknown" },
+  "showMore": { "message": "Show More" },
+  "hide": { "message": "Hide" },
+  "autoFormFill": { "message": "Auto Filling The Form" },
+  "autoFill": { "message": "Auto Fill" },
+  "category": { "message": "Category" },
+  "peopleOrProperty": { "message": "People Or Property" },
+  "keywordsPlaceHolder": {
+    "message": "Please separate each keyword with a comma (,)"
+  },
+  "addKeywords": { "message": "Always ADD This Keywords" },
+  "removeKeywords": { "message": "Always REMOVE This Keywords" },
+  "chooseFileType": { "message": "Choose File type" },
+  "chooseCategory": { "message": "Choose Category" },
+  "noForRecognize": {
+    "message": "Always select \"No\" for \"Recognizable people or property?\""
+  },
+  "alwaysAI": {
+    "message": "Always select \"Created using generative AI tools\""
+  },
+  "chooseFictional": {
+    "message": "Choose \"People and Property are fictional\""
+  },
+  "placeAt": { "message": "Place at" },
+  "front": { "message": "Front" },
+  "back": { "message": "Back" },
+  "custom": { "message": "Custom" },
+  "enter049": { "message": "Enter (0–49)" },
+  "guideKeyword": {
+    "message": "Use your keywords to influence the AI generates result(title and keywords.)"
+  },
+  "only3keyword": {
+    "message": "Only the first 3 keywords from each field will be used."
+  },
+  "helpAIByKeyword": {
+    "message": "To help the AI understand the image or video through your chosen keywords"
+  },
+  "singleKeyword": { "message": "Enable only single-word keywords" },
+  "singleKeywordDescribe": {
+    "message": "When enabled, all generated keywords will contain only one word each. Multiple-word keywords will not be allowed."
+  },
+  "startText": { "message": "Start Text" },
+  "endText": { "message": "End Text" },
+  "numberOfKeywords": { "message": "Number of keywords" },
+  "nicheKeyword": { "message": "Enable niche keywords" },
+  "nicheKeywordDescription": {
+    "message": "When enabled, most of the generated keywords will be very niche and difficult words. ** But their relevance will be reduced.**"
+  },
+  "coupon": { "message": "Coupon" }
+}

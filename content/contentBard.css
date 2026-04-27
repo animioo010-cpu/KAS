@@ -1,0 +1,283 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@100;200;300;400;500;600;700&display=swap");
+/* Extension Css------------------------------------------ */
+body {
+  font-family: "IBM Plex Sans Thai", sans-serif !important;
+  background: white !important;
+}
+
+chat-app,
+header {
+  opacity: 0 !important;
+}
+
+img#extensionLogo {
+  width: 35px;
+  padding-right: 5px;
+}
+
+#extensionHeaderLeft {
+  display: flex;
+  margin-left: 20px;
+}
+
+#extensionHeaderRight {
+  display: flex;
+  margin-right: 20px;
+}
+
+#extionsionTitle {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  margin-left: 5px;
+}
+
+#extensionHeader {
+  z-index: 9999995;
+  background: #222222 !important;
+  height: 50px;
+  position: relative;
+  box-shadow: 0px 0px 4px #b587cf;
+  width: 100vw !important;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#extensionVer {
+  font-size: x-small !important;
+}
+
+h1 {
+  font-size: 20px !important;
+  color: #ffffff !important;
+}
+
+.extensionBtn,
+.disBtn {
+  margin: 0px;
+  padding: 0px;
+  padding: 0px 10px;
+  font-weight: 600;
+  transition: background 0.1s;
+
+  border-radius: 20px !important;
+  cursor: pointer !important;
+  line-height: 28px !important;
+  outline: 0;
+  padding: 0 14px;
+  vertical-align: middle;
+  background: #222222 !important;
+  border: 2px white solid !important;
+  color: white !important;
+  display: flex !important;
+}
+
+.extensionBtn:hover {
+  background-color: #000000 !important;
+  color: white;
+}
+
+.disBtn {
+  background-color: #909090 !important;
+  color: rgb(32, 32, 32);
+  cursor: default;
+}
+
+#originalLink {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 20px;
+  color: black;
+
+  cursor: pointer;
+}
+
+#originalLink:hover {
+  text-decoration: underline;
+}
+
+#loadingScreenDiv,
+#screenDiv {
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999999;
+  background: #f5f5f5 !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  visibility: visible;
+  user-select: none !important;
+  position: fixed;
+}
+
+#screenDiv {
+  z-index: 9999990;
+}
+
+#screenContentDiv {
+  max-width: 800px;
+  min-width: 800px;
+  min-height: 200px;
+  background-color: white !important;
+  color: rgb(34, 34, 34);
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 25px;
+  border-radius: 20px;
+  font-size: 16px;
+  font-family: "Open Sans", Roboto, Arial, sans-serif;
+}
+
+#loadingScreenContent,
+#screenContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  user-select: none !important;
+}
+
+.removeLoadingScreen {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transition: opacity 2000ms ease, visibility 2000ms ease;
+}
+
+#loadingIcon {
+  margin: 5px;
+  animation: shakeIcon 2s ease 0s infinite normal both;
+  user-select: none !important;
+}
+
+#loadingIcon img {
+  width: 200px;
+  height: 200px;
+}
+
+@keyframes shakeIcon {
+  0%,
+  100% {
+    transform: rotate(0deg);
+    transform-origin: 50% 50%;
+  }
+
+  10% {
+    transform: rotate(8deg);
+  }
+
+  20%,
+  40%,
+  60% {
+    transform: rotate(-10deg);
+  }
+
+  30%,
+  50%,
+  70% {
+    transform: rotate(10deg);
+  }
+
+  80% {
+    transform: rotate(-8deg);
+  }
+
+  90% {
+    transform: rotate(8deg);
+  }
+}
+
+#loadingText {
+  font-size: 30px;
+  margin-top: 10px;
+  color: #9f78ad;
+  text-align: center;
+}
+
+#newWordDiv {
+  font-size: 18px;
+  text-align: center;
+  font-weight: normal !important;
+  max-width: 1200px;
+}
+
+/* .extensionBtn:hover > img {
+  display: none !important;
+} */
+
+button {
+  cursor: pointer;
+}
+
+#copyIcon {
+  vertical-align: middle;
+  width: 15px;
+  animation: shakeIcon 1s ease 0s 1 normal both;
+}
+
+@keyframes shakeIcon {
+  0%,
+  100% {
+    transform: translateX(0%);
+    transform-origin: 50% 50%;
+  }
+
+  15% {
+    transform: translateX(-8px) rotate(-6deg);
+  }
+
+  30% {
+    transform: translateX(5px) rotate(6deg);
+  }
+
+  45% {
+    transform: translateX(-5px) rotate(-3.6deg);
+  }
+
+  60% {
+    transform: translateX(2.5px) rotate(2.4deg);
+  }
+
+  75% {
+    transform: translateX(-3px) rotate(-1.2deg);
+  }
+}
+
+.KeywordBox[data-v-6411bfc4] {
+  background: white !important;
+}
+
+#chatGptLogo {
+  color: #9f78ad;
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+
+  user-select: none;
+}
+
+#chatGptLogo img {
+  width: 32px;
+  height: 32px;
+  margin: 10px;
+}
+
+#screenContentFooter {
+  color: #9f78ad;
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  align-items: center;
+  font-size: 14px;
+  user-select: none;
+  margin-right: 30px;
+  margin-top: 10px;
+  height: 20px !important;
+}
